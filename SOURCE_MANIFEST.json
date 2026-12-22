@@ -203,8 +203,8 @@
     },
     {
       "path": "skills/codex-model-router/agents/openai.yaml",
-      "sha256": "94b3ed91dcca3db4eae8f4151119eb324e86f6f87a1f4b4dee46b8006f2d5e81",
-      "bytes": 375
+      "sha256": "042ac091051e289bb7416d7db93400bab5ce434209f49fb17ad6147164f31876",
+      "bytes": 343
     },
     {
       "path": "skills/codex-model-router/docs/assets/benchmark-quality-score.png",
@@ -228,23 +228,23 @@
     },
     {
       "path": "skills/codex-model-router/README.md",
-      "sha256": "58d686fbd0bbdcf5f2e88ba34ca926185c73e6ddcb33e8fee8da65743806cafb",
-      "bytes": 4798
+      "sha256": "e7c529e0fbe20057c5e6fd352721be0b6ebeda9d2beebd3310bc6fb64b10058e",
+      "bytes": 5671
     },
     {
       "path": "skills/codex-model-router/references/routing-policy.md",
-      "sha256": "9faf510d569c546f1462dfffb95f55b73968951ee9151e35be5e16e0b277792f",
-      "bytes": 8071
+      "sha256": "c5acab46453f4cd10091fda3221fdc3aacf032164677bd2bad8cea70fca4cff8",
+      "bytes": 9558
     },
     {
       "path": "skills/codex-model-router/scripts/route_task.py",
-      "sha256": "cc7c2cb1b0e05281215714aaba6055f4237edf9988109d61546e33b9e035b6ac",
-      "bytes": 17511
+      "sha256": "058f628d007bdca2288296729e757596c5229617862b2b2c3755a3d339c669bc",
+      "bytes": 24848
     },
     {
       "path": "skills/codex-model-router/SKILL.md",
-      "sha256": "7ae3f90318a1a3456185269d2bab3f8b128571d3333ae817441a322efd8f87f0",
-      "bytes": 10306
+      "sha256": "9a9cb27dd6d9fbef479f59d4eb85ff2c0b214155307a859a03406c391d35491b",
+      "bytes": 9702
     },
     {
       "path": "skills/presentation-design-pro/agents/openai.yaml",
